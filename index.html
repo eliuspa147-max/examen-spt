@@ -583,7 +583,7 @@ function payload() {
   return new URLSearchParams(f).toString();
 }
 // Registro de resultados: web app de Google Apps Script que escribe en la planilla del docente.
-const ENDPOINT = '__ENDPOINT__';
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxOsn30fhiPzzC86bmM2akJtIPSN0RRP3XORwJgOLSTllhsakCiknjh30pB4XrkJR2z/exec';
 function enviar(primerIntento) {
   const body = payload();
   if (primerIntento && document.visibilityState === 'hidden' && navigator.sendBeacon) {
